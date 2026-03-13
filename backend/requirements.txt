@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+ase
+pymatgen
+huggingface_hub
+torch
+fairchem-core
+orb-models
